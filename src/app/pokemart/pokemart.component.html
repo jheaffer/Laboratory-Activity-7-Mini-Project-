@@ -1,0 +1,23 @@
+<div class="mart-container">
+  <div class="mart-header">
+    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png" width="40">
+    <h1>PokéMart Official Catalog</h1>
+  </div>
+
+  <div class="item-grid">
+    @for (item of svc.martItems(); track item.name) {
+      <div class="item-card">
+        <div class="image-wrapper">
+          <img [src]="item.image" [alt]="item.name" class="item-pic">
+        </div>
+        
+        <div class="item-name">{{ item.name }}</div>
+        <div class="price-box">₽{{ item.price }}</div>
+        
+        <button class="buy-btn" (click)="svc.addToCart(item)">
+          Add to Bag
+        </button>
+      </div>
+    }
+  </div>
+</div>

@@ -1,0 +1,25 @@
+<div class="bag-container">
+  <div class="bag-header">
+    <h2>🎒 My Adventure Bag</h2>
+    <span>{{ svc.cart().length }} Items</span>
+  </div>
+
+  <div class="item-list">
+    @for (item of svc.cart(); track $index) {
+      <div class="item-row">
+        <img [src]="item.image" class="bag-sprite">
+        <div class="item-details">
+          <div class="item-name">{{ item.name }}</div>
+          <div class="item-price">₽{{ item.price }}</div>
+        </div>
+      </div>
+    } @empty {
+      <p style="text-align: center; padding: 40px; color: #999;">Your bag is empty!</p>
+    }
+  </div>
+
+  <div class="footer">
+    <div class="total-text">TOTAL: ₽{{ svc.totalPrice() }}</div>
+    <button class="clear-btn" (click)="svc.clearCart()">Dump All Items</button>
+  </div>
+</div>

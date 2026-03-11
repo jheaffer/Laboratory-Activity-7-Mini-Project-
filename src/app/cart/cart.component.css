@@ -1,0 +1,79 @@
+.bag-container {
+  max-width: 700px;
+  margin: 50px auto;
+  background: #ffffff;
+  border: 3px solid #30a7d7; /* PokéMart Blue */
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.bag-header {
+  background: #30a7d7;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bag-header h2 { margin: 0; font-size: 1.8rem; }
+
+.item-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.item-row {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s;
+}
+
+.item-row:hover { background: #f0faff; }
+
+.bag-sprite {
+  width: 50px;
+  height: 50px;
+  margin-right: 20px;
+  image-rendering: pixelated;
+}
+
+.item-details { flex-grow: 1; }
+
+.item-name { font-weight: bold; font-size: 1.1rem; }
+
+.item-price { color: #2e7d32; font-family: monospace; }
+
+.footer {
+  padding: 25px;
+  background: #f8f9fa;
+  text-align: right;
+}
+
+.total-text {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #1b53ba;
+  margin-bottom: 15px;
+}
+
+.clear-btn {
+  background: #e3350d;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #a12308;
+}
+
+.clear-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #a12308;
+}
